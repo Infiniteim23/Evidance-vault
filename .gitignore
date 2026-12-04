@@ -1,0 +1,10 @@
+target/
+.idea/
+*.iml
+.env
+storage/evidence/*
+!storage/evidence/.gitkeep
+backups/
+certs/
+.env*
+! .env.example
